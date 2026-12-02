@@ -12,11 +12,11 @@
 
 Name:		samsung-unified-driver
 Version:	1.00.37
-Release:	1
+Release:	2
 Group:		System/Kernel and hardware
 License:	Samsung
 Summary:	Unified Linux Driver for Samsung printers and scanners
-Url:		https://www.samsung.com
+Url:		https://www.samsung.com/ch/
 Source0:	http://downloadcenter.samsung.com/content/DR/201512/20151210091120064/uld_v%{version}_00.99.tar.gz
 Source1:	xerox_mfp-smfp.conf
 Source100:	%{name}.rpmlintrc
